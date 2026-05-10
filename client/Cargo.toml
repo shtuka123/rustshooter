@@ -1,0 +1,22 @@
+[package]
+name = "client"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+bevy = { version = "0.14", default-features = false, features = [
+    "bevy_asset",
+    "bevy_core_pipeline",
+    "bevy_render",
+    "bevy_sprite",
+    "bevy_text",
+    "bevy_ui",
+    "bevy_winit",
+    "multi_threaded",
+    "png",
+    "x11",
+] }
+bincode.workspace = true
+clap.workspace = true
+shared.workspace = true
